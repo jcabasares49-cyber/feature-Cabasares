@@ -1,0 +1,1 @@
+As a busy student, I want AI to analyze my sleep pattern and schedule to automatically adjust my alarm time, so that i can wake up feeling rested and on time, for my classes.
